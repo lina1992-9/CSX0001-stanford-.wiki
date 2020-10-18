@@ -6,7 +6,6 @@ print(1, 2);
 1 2
 
 2. 
----
 print(6, "hi");
 print("hello", 2, "bye");
 ---
@@ -14,7 +13,6 @@ print("hello", 2, "bye");
 hello 2 bye
 
 3.
----
 x = 7;
 print(x);
 print("lucky", x);
@@ -25,7 +23,7 @@ lucky 7
 x is 7
 
 4.
----
+
 
         - x -
       0 1 2 3 4
