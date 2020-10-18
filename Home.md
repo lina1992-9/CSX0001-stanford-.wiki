@@ -2,5 +2,4 @@ Welcome to the CSX0001-stanford- wiki!
 
 
 
-
-[[check|(Week 1)]]
+[[Week 1|(Week 1)]]
