@@ -27,4 +27,4 @@ lucky 7
 x is 7
 
 #### 4.
-![Image Diagram](https://www.dropbox.com/s/hwwys6n6fui2wf3/Capture%20d%E2%80%99%C3%A9cran%202020-10-18%20%C3%A0%2020.58.47.png?)
+![Image Diagram](https://www.dropbox.com/s/hwwys6n6fui2wf3/Capture%20d%E2%80%99%C3%A9cran%202020-10-18%20%C3%A0%2020.58.47.png?dl=0)
